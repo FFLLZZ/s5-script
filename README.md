@@ -42,8 +42,8 @@
            "host": "example3.com",
            "port": 22,
            "username": "user3",
-           "password": "password2"
-           "uuid": "97f19d62-1345-486a-b6d9-4196d9703548"
+           "password": "password2",
+           "uuid": "97f19d62-1345-486a-b6d9-4196d9703548",
            "server_port": "1100"
        }
    ]
